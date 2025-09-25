@@ -1,0 +1,2 @@
+# second_hand_trading-withAI
+二次开发的校园二手平台项目,内置openai的文字图片自动检测功能
